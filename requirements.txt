@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+pandas
+statsmodels
+filterpy
+ipykernel
+
+# Course library (tsa_lth), installed straight from the course repository
+tsa-lth @ git+https://github.com/andreasjak/TimeSeriesAnalysis.git#subdirectory=TimeSeriesAnalysis-main/TimeSeriesAnalysis-main
